@@ -4,3 +4,8 @@
 * [2da Entrevista](https://github.com/sgotta/Bestnid/blob/master/Entrevista002_Bestnid.pdf)
 * [Cuestionario](https://github.com/sgotta/Bestnid/blob/master/Cuestionario101_Bestnid.pdf)
 * [Documento SRS](https://github.com/sgotta/Bestnid/blob/master/Std%20(830)%20-%202015.pdf)
+
+###Segunda entrega:
+
+* DER
+* piv
