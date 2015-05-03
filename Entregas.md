@@ -15,6 +15,7 @@
 
 * [Modelo Lógico](https://github.com/sgotta/Bestnid/blob/master/logico.png)
 * [Modelo Físico](https://github.com/sgotta/Bestnid/blob/master/TABLAS.pdf)
+* [DER](https://github.com/sgotta/Bestnid/blob/master/BestnidDB.png)
 
 ###Tercer entrega:
 
