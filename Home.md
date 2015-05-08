@@ -18,3 +18,4 @@
 * 30/4 Reunion grupal entrega 3.
 * 2/5 Reunion grupal correccion entrega 2.
 * 3/5 Reunion grupal correccion entrega 2 (se envia corrección).
+* 7/5 Reunion grupal entrega 3.
