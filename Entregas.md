@@ -19,4 +19,4 @@
 
 ###Tercer entrega:
 
-* [PGP]()
+* [PGP](https://github.com/sgotta/Bestnid/blob/master/PGP-2015-V02.00.pdf)
