@@ -19,3 +19,7 @@
 * 2/5 Reunion grupal correccion entrega 2.
 * 3/5 Reunion grupal correccion entrega 2 (se envia corrección).
 * 7/5 Reunion grupal entrega 3.
+* 8/5 Reunion con ayudante (entrega 3 + consulta entrega 4).
+* 14/5 Reunion grupal entrega 4 (Riesgos e interfaz).
+* 15/5 Reunion grupal entrega 4 y consulta sobre Riesgos.
+* 18/5 Reunion grupal entrega 4.
