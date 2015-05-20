@@ -20,3 +20,7 @@
 ###Tercer entrega:
 
 * [PGP](https://github.com/sgotta/Bestnid/blob/master/PGP-2015-V02.00.pdf)
+
+###Corrección tercer entrega
+
+* [PGP Correción] (https://github.com/sgotta/Bestnid/blob/master/PGP-2015-V02.00-Corregida.pdf)
