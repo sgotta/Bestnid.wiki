@@ -23,3 +23,4 @@
 * 14/5 Reunion grupal entrega 4 (Riesgos e interfaz).
 * 15/5 Reunion grupal entrega 4 y consulta sobre Riesgos.
 * 18/5 Reunion grupal entrega 4.
+* 21/5 Reunion grupal entrega 4.
